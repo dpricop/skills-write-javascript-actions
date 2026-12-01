@@ -36,5 +36,10 @@
 ehthumbs.db
 Thumbs.db
 
+# IDE files #
+#############
+.idea/
+
 # Add Node modules below #
 ################
+node_modules/
